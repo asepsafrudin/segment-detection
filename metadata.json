@@ -1,0 +1,7 @@
+{
+  "name": "robotik spasial detection",
+  "description": "aplikasi berbasis ai untuk mendeteksi objek dalam gambar.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
